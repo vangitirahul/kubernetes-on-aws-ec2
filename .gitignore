@@ -1,14 +1,130 @@
-# macOS
+# ============================================
+# Operating System Files
+# ============================================
 .DS_Store
-
-# Windows
 Thumbs.db
+*.swp
+*.swo
+*~
+.Directory
 
-# VS Code
+# ============================================
+# IDE & Editor Files
+# ============================================
 .vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.iml
+.project
+.classpath
+.settings/
 
-# Logs
+# ============================================
+# Terraform
+# ============================================
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+terraform.tfvars
+crash.log
+crash.*.log
+
+# ============================================
+# Ansible
+# ============================================
+*.retry
+ansible/inventory/
+ansible/group_vars/
+ansible/host_vars/
+*.vault
+
+# ============================================
+# Kubernetes
+# ============================================
+kubeconfig*
+admin.conf
+*.kubeconfig
+*.pem
+*.key
+
+# ============================================
+# AWS
+# ============================================
+*.pem
+aws-credentials.txt
+credentials
+config
+
+# ============================================
+# Secrets & Credentials
+# ============================================
+.env
+*.secret
+secrets/
+credentials.json
+*.cred
+
+# ============================================
+# Logs & Temporary Files
+# ============================================
 *.log
-
-# Temporary files
 *.tmp
+*.temp
+*.out
+*.err
+
+# ============================================
+# SSH Keys (Never commit these!)
+# ============================================
+*.pem
+*.ppk
+id_rsa
+id_rsa.pub
+id_dsa
+*.key
+
+# ============================================
+# Script Outputs
+# ============================================
+output/
+build/
+dist/
+
+# ============================================
+# Python
+# ============================================
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+*.egg
+
+# ============================================
+# Node
+# ============================================
+node_modules/
+npm-debug.log*
+
+# ============================================
+# YAML/JSON backups
+# ============================================
+*.yaml.bak
+*.yml.bak
+*.json.bak
+
+# ============================================
+# Generated Screenshots (keep placeholders only)
+# ============================================
+screenshots/*.png
+screenshots/*.jpg
+!screenshots/placeholder.md
+
+# ============================================
+# Project specific
+# ============================================
+personal-notes.md
+secrets.yaml
+
